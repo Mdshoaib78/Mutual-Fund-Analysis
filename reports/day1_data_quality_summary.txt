@@ -1,0 +1,70 @@
+Day 1 - Data Quality Summary
+
+Dataset: fund_master.csv
+------------------------
+• Shape: (5200, 12)
+• Duplicate Rows: 0
+• Missing Values:
+  - Category: 12
+• Scheme Code datatype: Integer
+• Launch Date datatype: Object (Needs conversion to datetime)
+
+Observations:
+- Dataset is mostly clean.
+- Category column requires handling missing values.
+- Launch Date should be converted to datetime format.
+
+# Day 1 Data Quality Summary
+
+## Project
+Mutual Fund Analysis
+
+## Data Ingestion
+- Successfully loaded 10 datasets.
+- Converted Excel files to CSV.
+- Loaded all datasets using Pandas.
+
+## Data Exploration
+- Checked dataset dimensions using .shape.
+- Reviewed column data types.
+- Displayed sample records using .head().
+- Checked missing values.
+- Checked duplicate records.
+
+## API Integration
+- Retrieved live NAV data using mfapi.in API.
+- Converted JSON response into a DataFrame.
+- Saved NAV history as CSV.
+
+## Fund Master Exploration
+- Categories:
+  - Equity
+  - Debt
+
+- Sub Categories:
+  - Large Cap
+  - Mid Cap
+  - Small Cap
+  - Flexi Cap
+  - ELSS
+  - Index
+  - Index/ETF
+  - Liquid
+  - Short Duration
+  - Gilt
+  - Value
+  - Large & Mid Cap
+
+- Risk Categories:
+  - Low
+  - Moderate
+  - Moderately High
+  - High
+  - Very High
+
+## AMFI Validation
+- Verified AMFI codes between fund_master and nav_history.
+- Missing codes: (fill in the result from your validation)
+
+## Conclusion
+The datasets have been successfully ingested and explored. Initial quality checks were completed, and the data is ready for cleaning, transformation, and analysis in the next phase.
