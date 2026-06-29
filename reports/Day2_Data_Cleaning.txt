@@ -1,0 +1,39 @@
+## Data Quality Summary - NAV History
+
+- Total Records: 46,000
+- Missing Values: 0
+- Duplicate Rows: 0
+- Date converted to datetime format
+- Data sorted by AMFI Code and Date
+- Missing NAV handled using forward fill
+- Minimum NAV = 26.1366
+- No invalid NAV values (NAV > 0)
+
+📄 Data Quality Summary
+
+Add a Markdown cell in your notebook:
+
+## Data Quality Summary - Investor Transactions
+
+- Total Records: 32,778
+- Missing Values: 0
+- Duplicate Rows: 0
+- Transaction Date converted to datetime
+- Transaction Types are standardized
+- Minimum Transaction Amount = ₹400
+- No invalid transaction amounts
+- Valid KYC Status values: Verified, Pending
+
+📄 Add a Markdown Summary
+
+Create a Markdown cell and write:
+
+## Data Quality Summary - Scheme Performance
+
+- Total Records: 40
+- Missing Values: 0
+- Duplicate Rows: 0
+- Return columns validated as numeric
+- Expense ratio validated (0.1%–2.5%)
+- No invalid return values detected
+- Cleaned dataset saved to data/processed
